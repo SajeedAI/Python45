@@ -47,6 +47,13 @@ AI ML
 Python and ITs Modules 
 FAST API + AWS + Docker + Kubernetes etc...)
 
+> 1st Week program check the prerecorderd clasess
+> Python Batch
+> Django + FATS API
+> Cloud
+> AI ML
+
+
 
 
 
